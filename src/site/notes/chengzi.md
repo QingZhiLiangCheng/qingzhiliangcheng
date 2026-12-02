@@ -1,5 +1,5 @@
 ---
-{"sticker":"emoji//1f3e0","dg-publish":true,"dg-home":false,"created":"2025-08-15T09:37","updated":"2026-08-31T14:42","permalink":"/chengzi/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"sticker":"emoji//1f3e0","created":"2025-08-15T09:37","updated":"2026-08-31T14:42"}}
+{"sticker":"emoji//1f3e0","dg-publish":true,"dg-home":false,"created":"2025-08-15T09:37","updated":"2026-12-02T12:19","permalink":"/chengzi/","dgPassFrontmatter":true,"noteIcon":"","dg-note-properties":{"sticker":"emoji//1f3e0","created":"2025-08-15T09:37","updated":"2026-12-02T12:19"}}
 ---
 
 
@@ -176,7 +176,7 @@ LCU的操作系统课的实验分为三个部分 分别是进程调度实验, �
 [[math/MIT 18.01 Single Variable Calculus/MIT 18.01 Single Variable Calculus\|MIT 18.01 Single Variable Calculus]]
 [[DataBase Systems/CMU 15-721 Advanced Database Systems/CMU 15-721 Advanced Database Systems\|CMU 15-721 Advanced Database Systems]]
 [[LCU其他课程/LCU Web/LCU Web\|LCU Web]]
-[[high-language/Java/LCU Java\|LCU Java]]
+[[high-language/LCU Java/LCU Java\|LCU Java]]
 [[libiry/passages/notes\|notes]]
 
 [[Data Structure/LCU DataStructure/My DataStructure/SingleLinkedList\|SingleLinkedList]]
@@ -197,7 +197,7 @@ LCU的操作系统课的实验分为三个部分 分别是进程调度实验, �
 - [[DataBase Systems/LCU Database System/LCU Database System\|LCU Database System]]
 -  [[Operating System/LCU Operating System/LCU Operating System\|LCU Operating System]]
 - [[LCU其他课程/LCU Web/LCU Web\|LCU Web]]
-- [[high-language/Java/LCU Java\|LCU Java]]
+- [[high-language/LCU Java/LCU Java\|LCU Java]]
 - [[algorithm/LCU算法设计与分析/LCU算法设计与分析\|LCU算法设计与分析]]
 #### 大三上
 - [[LCU其他课程/LCU 软件测试/LCU 软件测试\|LCU 软件测试]]
@@ -217,9 +217,9 @@ LCU的操作系统课的实验分为三个部分 分别是进程调度实验, �
 [[DataBase Systems/CMU 15-721 Advanced Database Systems/CMU 15-721 Advanced Database Systems\|CMU 15-721 Advanced Database Systems]]
 [[DataBase Systems/LCU Database System/LCU Database System\|LCU Database System]]
 [[high-language/CPP/CPP\|CPP]]
-[[high-language/Java/LCU Java\|LCU Java]]
+[[high-language/LCU Java/LCU Java\|LCU Java]]
 [[LCU其他课程/LCU 软件测试/LCU 软件测试\|LCU 软件测试]]
-[[LCU其他课程/LCU Computer Networking/LCU计网\|LCU计网]]
+[[LCU其他课程/LCU Computer Networking/LCU Computer Networking\|LCU Computer Networking]]
 [[LCU其他课程/LCU Web/LCU Web\|LCU Web]]
 [[LCU其他课程/LCU软件设计和体系结构/LCU软件设计和体系结构\|LCU软件设计和体系结构]]
 [[LCU其他课程/LCU项目管理/LCU项目管理\|LCU项目管理]]
@@ -232,6 +232,7 @@ LCU的操作系统课的实验分为三个部分 分别是进程调度实验, �
 [[Operating System/NJU OS Operating System Design and Implementation/NJU OS Operating System Design and Implementation\|NJU OS Operating System Design and Implementation]]
 [[Principles of computer composition/西电车向泉老师计算机组成原理/西电车向泉老师计算机组成原理\|西电车向泉老师计算机组成原理]]
 [[Principles of computer composition/LCU principles of computer composition/LCU principles of computer composition\|LCU principles of computer composition]]
+[[CMU11785 Introduction to Deep Learning/CMU11785 Introduction to Deep Learning\|CMU11785 Introduction to Deep Learning]]
 
 
 

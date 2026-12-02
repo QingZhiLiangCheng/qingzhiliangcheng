@@ -25,7 +25,7 @@ CMU15-213其实我很早就开始接触了，我最早接触的是CSAPP这本书
 不过最后我做了CS61B spring2021的Project2: Gitlet, 我感觉这个项目还是很有意思的, 最终是做了我的Java大作业.[[CS 61B/gitlet\|gitlet]]
 
 **其他LCU课程**
-LCU 2025年春 我上了 概率论, 算法设计与分析, [[Operating System/LCU Operating System/LCU Operating System\|操作系统]], [[DataBase Systems/LCU Database System/LCU Database System\|数据库]], [[LCU其他课程/LCU Web/LCU Web\|LCU Web]],[[high-language/Java/LCU Java\|LCU Java]]...
+LCU 2025年春 我上了 概率论, 算法设计与分析, [[Operating System/LCU Operating System/LCU Operating System\|操作系统]], [[DataBase Systems/LCU Database System/LCU Database System\|数据库]], [[LCU其他课程/LCU Web/LCU Web\|LCU Web]],[[high-language/LCU Java/LCU Java\|LCU Java]]...
 期中操作系统和数据库我是整理了实验, 课程设计, 以及最后期末复习专题的笔记, 不过事实证明是我操作系统和数据库的大题我都想难了呃呃. 操作系统最后只是单考算法过程, 根本没有综合大题😭; 数据库根本就没考存储过程和触发器的大题😅
 
 #### 其他方面
